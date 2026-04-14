@@ -11,4 +11,8 @@ void Enemy::Update(const Vector2& playerPos) {
     // Di chuyển về phía Player
     position.x += direction.x * speed;
     position.y += direction.y * speed;
+
+    if (shootTimer > 0) {
+        shootTimer -= GetFrameTime();
+    }
 }

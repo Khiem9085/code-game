@@ -9,6 +9,8 @@ public:
     int maxHp;
     int damage;
     float speed;
+    float shootTimer = 0.0f;
+    float shootCooldown = 0.0f;
     EnemyType type;
 
     Enemy(Vector2 pos, EnemyType t) {
@@ -33,6 +35,7 @@ public:
             hp = maxHp = 70;
             damage = 10;
             color = MAROON;
+            shootCooldown = 2.0f;
         }
     }
 
